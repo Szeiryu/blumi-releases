@@ -1,5 +1,9 @@
 # Novedades de Blumi
 
+## 0.33 (2026-12-30)
+
+El cuarto de juegos de Blumito trae cuatro minijuegos que se juegan de oído: cazar el ratón, repetir la canción, escondite y atrapar pescaditos. Y Blumito estrena sonidos: maullidos, ronroneos, agua, secador y más.
+
 ## 0.32 (2026-12-30)
 
 Blumito ahora es una mascota: nace de un huevo, hay que darle de comer, bañarlo, dejarlo dormir y curarlo, y si no lo cuidas puede enfermar y morir. Tiene su casa con habitaciones y hay cosas nuevas en El Mercadito. Quien ya lo tenía lo conserva. Además, botón «Tengo un código» en el menú y varios arreglos.
