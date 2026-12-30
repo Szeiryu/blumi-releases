@@ -1,5 +1,9 @@
 # Novedades de Blumi
 
+## 0.32 (2026-12-30)
+
+Blumito ahora es una mascota: nace de un huevo, hay que darle de comer, bañarlo, dejarlo dormir y curarlo, y si no lo cuidas puede enfermar y morir. Tiene su casa con habitaciones y hay cosas nuevas en El Mercadito. Quien ya lo tenía lo conserva. Además, botón «Tengo un código» en el menú y varios arreglos.
+
 ## 0.31 (2026-12-29)
 
 Blumi ya está también en inglés: se elige solo según tu teléfono y se cambia en Ajustes.
