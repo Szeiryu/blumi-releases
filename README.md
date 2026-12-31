@@ -2,7 +2,7 @@
 
 Juego para Android de combinar piezas en un tablero, con reglas y personajes propios, que se juega igual con o sin vista.
 
-Trae niveles en un mapa, reto del día, contrarreloj, maratón, Lanzablumis (una resortera de Blumis), El jardín en guerra, tareas diarias, tiendas y Blumito, un gatito al que cuidar. Todo lo que se ve se puede oír con TalkBack, no hace falta arrastrar, nada depende solo del color y solo hay reloj en los modos que lo anuncian. También hay un modo calma.
+Trae niveles en un mapa, reto del día, contrarreloj, maratón, Lanzablumis (una resortera de Blumis), El jardín en guerra, tareas diarias, tiendas y Blumito, un gatito virtual que nace de un huevo: hay que darle de comer, bañarlo, dejarlo dormir y curarlo, se acaricia deslizando el dedo, tiene su casa con habitaciones y cuatro minijuegos que se juegan de oído. Todo lo que se ve se puede oír con TalkBack, no hace falta arrastrar, nada depende solo del color y solo hay reloj en los modos que lo anuncian. También hay un modo calma.
 
 ## Descargar
 
@@ -18,4 +18,4 @@ Más juegos y noticias en [szeiryu.com](https://szeiryu.com). Novedades de cada 
 
 ## English
 
-Blumi is a match-pieces game for Android, fully playable with TalkBack and also visually, with a cat to look after. Download `blumi.apk` from [Releases](https://github.com/Szeiryu/blumi-releases/releases/latest). Android 7 or later. Available in Spanish and English.
+Blumi is a match-pieces game for Android, fully playable with TalkBack and also visually, with a virtual cat that hatches from an egg: feed it, bathe it, pet it and play four audio minigames with it. Download `blumi.apk` from [Releases](https://github.com/Szeiryu/blumi-releases/releases/latest). Android 7 or later. Available in Spanish and English.
