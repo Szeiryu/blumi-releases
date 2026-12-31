@@ -1,5 +1,9 @@
 # Novedades de Blumi
 
+## 0.34 (2026-12-30)
+
+Blumito estrena dibujos y se anima con todo lo que hace, con fondo en cada habitación. Se acaricia manteniendo el dedo y se mueve solo por la casa. La tienda está ordenada por secciones, los minijuegos tienen música, hay una nana para dormir y sonidos nuevos en la resortera.
+
 ## 0.33 (2026-12-30)
 
 El cuarto de juegos de Blumito trae cuatro minijuegos que se juegan de oído: cazar el ratón, repetir la canción, escondite y atrapar pescaditos. Y Blumito estrena sonidos: maullidos, ronroneos, agua, secador y más.
