@@ -1,5 +1,9 @@
 # Novedades de Blumi
 
+## 0.37 (2027-01-01)
+
+- En Lanzablumis, al terminar un nivel el botón «Siguiente nivel» queda a la vista. En algunos teléfonos Android quedaba fuera de la pantalla.
+
 ## 0.36
 
 - Tu progreso se guarda en tu cuenta y es el mismo en la app y en la web.
