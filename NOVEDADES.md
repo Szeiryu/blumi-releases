@@ -1,5 +1,11 @@
 # Novedades de Blumi
 
+## 0.36
+
+- Tu progreso se guarda en tu cuenta y es el mismo en la app y en la web.
+- Nuevo botón «Mi cuenta» en el menú, con «Guardar ahora».
+- Si la app y la web tienen cosas distintas, eliges cuál conservar; antes se guarda una copia.
+
 ## 0.34 (2026-12-30)
 
 Blumito estrena dibujos y se anima con todo lo que hace, con fondo en cada habitación. Se acaricia manteniendo el dedo y se mueve solo por la casa. La tienda está ordenada por secciones, los minijuegos tienen música, hay una nana para dormir y sonidos nuevos en la resortera.
