@@ -1,5 +1,9 @@
 # Novedades de Blumi
 
+## 0.38 (2027-01-01)
+
+- En Lanzablumis, al ganar un nivel, «Siguiente nivel», «Repetir» y «Mapa» se ven enteros sin arrastrar la pantalla.
+
 ## 0.37 (2027-01-01)
 
 - En Lanzablumis, al terminar un nivel el botón «Siguiente nivel» queda a la vista. En algunos teléfonos Android quedaba fuera de la pantalla.
